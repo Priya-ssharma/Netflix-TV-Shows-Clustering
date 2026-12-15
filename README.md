@@ -1,8 +1,6 @@
 # Netflix-TV-Shows-Clustering
 TV Shows clustering analysis using Python, Pandas, Scikit-learn, K-Means and Hierarchical Clustering.
 
-# Netflix TV Shows Clustering
-
 ## Project Overview
 This project applies unsupervised machine learning to group TV shows into meaningful clusters based on their numerical characteristics.
 
