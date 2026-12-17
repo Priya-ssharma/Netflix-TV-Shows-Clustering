@@ -38,6 +38,20 @@ The objective is to identify patterns in the streaming catalogue using K-Means a
 ## Project Outcome
 The project demonstrates how unsupervised learning can support catalogue segmentation and help identify broad patterns in TV show characteristics.
 
+## Repository Files
+
+- **Netflix_TV_Shows_Clustering.ipynb** – Main Python notebook containing data preparation, exploratory analysis and clustering.
+- **Netflix_title.csv** – Original CSV dataset used by the notebook.
+- **Netflix_Titles.xlsx** – Formatted Excel version for easy viewing.
+
+## How to Run
+
+1. Open the notebook in Google Colab.
+2. Upload `Netflix_title.csv` when prompted.
+3. Run the cells from top to bottom.
+
+
+
 The clusters are exploratory groups and do not represent actual viewer preferences or popularity.
 
 ## Project File
